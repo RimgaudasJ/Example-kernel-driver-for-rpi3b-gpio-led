@@ -1,0 +1,10 @@
+config CUSTOM_LED_DRIVER
+	tristate "MyCompany custom GPIO LED driver"
+	depends on OF && GPIOLIB
+	help
+	  This driver drives a GPIO LED via a platform device matched by
+	  the compatible string "mycompany,my-leds". It supports steady
+	  on/off and blinking behaviour configurable via module parameters.
+
+	  To compile this driver as a module, choose M here: the module
+	  will be called custom_led_driver.
